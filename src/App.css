@@ -1,0 +1,427 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  scroll-behavior: smooth;
+}
+
+.home-section {
+  height: 100vh;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}.overlay {
+  position: absolute;
+  z-index: 2;
+}
+.profile-photo {
+  width: 260px;
+  height: 260px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.highlight {
+  color: rgb(133, 209, 3);
+}
+.lead {
+  color: rgb(133, 209, 3);
+}
+.overlay {
+  color: #209a6d;
+}
+.btn-custom {
+  background: linear-gradient(45deg, #8a3fd0, #da4126);
+  color: #191414;
+  border-radius: 25px;
+  padding: 10px 20px;
+  text-decoration: none;
+}
+
+.background-animation {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  z-index: 1;
+  margin: 0;
+  padding: 0;
+}
+
+.background-animation li {
+  position: absolute;
+  list-style: none;
+  display: block;
+  width: 20px;
+  height: 20px;
+  background: rgba(255, 255, 255, 0.2);
+  animation: animate 25s linear infinite;
+  bottom: -150px;
+  border-radius: 50%;
+}
+
+@keyframes animate {
+  0% { transform: translateY(0) rotate(0deg); opacity: 1; }
+  100% { transform: translateY(-1000px) rotate(720deg); opacity: 0; }
+}
+.background-animation li:nth-child(2) {
+  left: 10%;
+  width: 20px;
+  height: 20px;
+  animation-delay: 2s;
+  animation-duration: 12s;
+}
+.background-animation li:nth-child(1) {
+  left: 25%;
+  width: 80px;
+  height: 80px;
+  animation-delay: 0s;
+}
+.background-animation li:nth-child(3) {
+  left: 40%;
+  width: 20px;
+  height: 20px;
+  animation-delay: 4s;
+}
+.background-animation li:nth-child(4) {
+  left: 55%;
+  width: 50px;
+  height: 50px;
+  animation-delay: 0s;
+  animation-duration: 18s;
+}
+.background-animation li:nth-child(5) {
+  left: 70%;
+  width: 20px;
+  height: 20px;
+  animation-delay: 0s;
+}
+.background-animation li:nth-child(6) {
+  left: 85%;
+  width: 150px;
+  height: 150px;
+  animation-delay: 3s;
+}
+.background-animation li:nth-child(7) {
+  left: 50%;
+  width: 25px;
+  height: 25px;
+  animation-delay: 7s;
+  animation-duration: 12s;
+}
+.background-animation li:nth-child(8) {
+  left: 15%;
+  width: 15px;
+  height: 15px;
+  animation-delay: 15s;
+  animation-duration: 45s;
+}
+
+
+.background-animation li:nth-child(9) {
+  left: 90%;
+  width: 150px;
+  height: 150px;
+  animation-delay: 5s;
+}
+.background-animation li:nth-child(10) {
+  left: 80%;
+  width: 25px;
+  height: 25px;
+  animation-delay: 2s;
+  animation-duration: 35s;
+}   
+.background-animation li:nth-child(11) {
+  left: 30%;
+  width: 15px;
+  height: 15px;
+  animation-delay: 10s;
+  animation-duration: 25s;
+}
+.background-animation li:nth-child(12) {
+  left: 60%;
+  width: 150px;
+  height: 150px;
+  animation-delay: 7s;
+}
+.background-animation li:nth-child(13) {
+  left: 45%;
+  width: 25px;
+  height: 25px;
+  animation-delay: 15s;
+  animation-duration: 20s;
+}
+
+@media (max-width: 768px) {
+  .home-section {
+    height: auto;
+    padding: 50px 20px;
+    text-align: center;
+  }
+
+  .overlay h1 {
+    font-size: 2.5rem;
+  }
+
+  .overlay p {
+    font-size: 1rem;
+  }
+}
+.overlay h1 {
+  color: #fff;
+  font-size: 3rem;
+  margin: 0;
+} 
+   
+.overlay p {
+  color: #ddd;
+  font-size: 1.2rem;
+  margin: 10px 0 20px;
+} 
+.overlay .btn-custom {
+  font-size: 1rem;
+  transition: background 0.3s ease;
+}
+ 
+.overlay .btn-custom:hover {
+  background: linear-gradient(45deg, #ff4b2b, #ff416c);
+  text-decoration: none;
+  color: #fff;
+} 
+
+/* Example for other sections */
+.section {
+  padding: 60px 20px;
+  text-align: center;
+}
+.section h2 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+.section p {
+  font-size: 1.1rem;
+  color: #555;
+  max-width: 800px;
+  margin: 0 auto;
+}
+.section .btn-custom {
+  margin-top: 20px;
+}
+/* Footer styling */
+footer {
+  background: #222;
+  color: #fff;
+  text-align: center;
+  padding: 20px 0;
+}
+footer p {
+  margin: 0;
+  font-size: 1rem;
+}
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .section h2 {
+    font-size: 2rem;
+  }
+  .section p {
+    font-size: 1rem;
+  }
+  .section .btn-custom {
+    font-size: 0.9rem;
+    padding: 8px 16px;
+  }
+  footer p {
+    font-size: 0.9rem;
+  }
+}
+/* Background animation styles */
+.background-animation {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.background-animation li {
+  position: absolute;
+  list-style: none;
+  display: block;
+  width: 20px;
+  height: 20px;
+  background: rgba(255, 255, 255, 0.2);
+  animation: animate 25s linear infinite;
+  bottom: -150px;
+  border-radius: 50%;
+}
+@keyframes animate {
+  0% { transform: translateY(0) rotate(0deg); opacity: 1; }
+  100% { transform: translateY(-1000px) rotate(720deg); opacity: 0; }
+}
+.background-animation li:nth-child(2) {
+  left: 10%;
+  width: 20px;
+  height: 20px;
+  animation-delay: 2s;
+  animation-duration: 12s;
+}
+.background-animation li:nth-child(1) {
+  left: 25%;
+  width: 80px;
+  height: 80px;
+  animation-delay: 0s;
+}
+.background-animation li:nth-child(3) {
+  left: 40%;
+  width: 20px;
+  height: 20px;
+  animation-delay: 4s;
+}
+.background-animation li:nth-child(4) {
+  left: 55%;
+  width: 50px;
+  height: 50px;
+  animation-delay: 0s;
+  animation-duration: 18s;
+}
+
+.background-animation li:nth-child(5) {
+  left: 70%;
+  width: 20px;
+  height: 20px;
+  animation-delay: 0s;
+}
+.background-animation li:nth-child(6) {
+  left: 85%;
+  width: 150px;
+  height: 150px;
+  animation-delay: 3s;
+}
+.background-animation li:nth-child(7) {
+  left: 50%;
+  width: 25px;
+  height: 25px;
+  animation-delay: 7s;
+  animation-duration: 12s;
+}
+
+.projects-section {
+  position: relative;
+  overflow: hidden;
+  background: #f8f9fa; /* fallback color */
+}
+.projects-section .background-animation li {
+  background: rgba(0, 0, 0, 0.1);
+}
+.projects-section .background-animation li:nth-child(1) {
+  background: rgba(0, 0, 0, 0.2);
+}
+.projects-section .background-animation li:nth-child(6) {
+  background: rgba(0, 0, 0, 0.3);
+}
+.projects-section .background-animation li:nth-child(9) {
+  background: rgba(0, 0, 0, 0.2);
+}
+.projects-section .background-animation li:nth-child(11) {
+  background: rgba(0, 0, 0, 0.15);
+}
+.projects-section .background-animation li:nth-child(15) {
+  background: rgba(0, 0, 0, 0.25);
+}
+.projects-section h2, .projects-section p {
+  position: relative;
+  z-index: 2;
+}
+.projects-section .btn-custom {
+  position: relative;
+  z-index: 2;
+}
+.projects-section .btn-custom:hover {
+  background: linear-gradient(45deg, #ff4b2b, #ff416c);
+  text-decoration: none;
+  color: #fff;
+}
+.projects-section {
+  position: relative;
+  overflow: hidden;
+  background: #f8f9fa; /* fallback color */
+}
+
+.animated-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  overflow: hidden;
+}
+
+.animated-bg::before,
+.animated-bg::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+  opacity: 0.4;
+  animation: float 12s infinite ease-in-out alternate;
+}
+
+.animated-bg::before {
+  width: 300px;
+  height: 300px;
+  top: -100px;
+  left: -100px;
+}
+
+.animated-bg::after {
+  width: 400px;
+  height: 400px;
+  bottom: -150px;
+  right: -150px;
+  animation-duration: 15s;
+}
+@keyframes float {
+  0% {
+    transform: translateY(0) translateX(0) scale(1);
+  }
+  100% {
+    transform: translateY(-20px) translateX(20px) scale(1.1);
+  }
+}
+.projects-section .background-animation li {
+  background: rgba(0, 0, 0, 0.1);
+}
+
+.projects-section .background-animation li:nth-child(1) {
+  background: rgba(0, 0, 0, 0.2);
+}
+.projects-section .background-animation li:nth-child(6) {
+  background: rgba(0, 0, 0, 0.3);
+}
+.projects-section .background-animation li:nth-child(9) {
+  background: rgba(0, 0, 0, 0.2);
+}
+.projects-section .background-animation li:nth-child(11) {
+  background: rgba(0, 0, 0, 0.15);
+}
+.projects-section .background-animation li:nth-child(15) {
+  background: rgba(0, 0, 0, 0.25);
+}
+.projects-section h2, .projects-section p {
+  position: relative;
+  z-index: 2;
+}
+.projects-section .btn-custom {
+  position: relative;
+  z-index: 2;
+}
+.projects-section .btn-custom:hover {
+  background: linear-gradient(45deg, #ff4b2b, #ff416c);
+  text-decoration: none;
+  color: #fff;
+} 
